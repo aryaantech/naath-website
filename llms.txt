@@ -1,26 +1,31 @@
 # Naath Industries Pvt. Ltd.
 
-> Naath Industries Pvt. Ltd. is a third-generation enterprise and indenting house established in 1981, based in India. We connect Indian buyers with reputed suppliers around the world. We do not manufacture or recycle material ourselves, we broker and indent the trade between global suppliers and Indian importers.
+> Naath Industries Pvt. Ltd. (naath.in) is a third-generation indenting house and trading agent in Mumbai, India, established in 1981. It connects Indian buyers with reputed suppliers around the world for raw wool, textile waste for recycling (mutilated rags), industrial wipers and mixed rags (used clothing). Naath does not manufacture or recycle material itself; it represents suppliers and indents (brokers) the import trade between global suppliers and buyers in India, shipped by container.
 
 ## What we trade (four product sectors)
-- Wools (/raw-wool.html): carpet grade raw wool, greasy raw wool, scoured raw wool, tannery raw wool, British raw wool, New Zealand raw wool, wool waste/noils, and raw wool above 26 microns / semi merino
-- Recycling (/textile-recycling.html): used clothing and textiles mutilated at origin for recycling: mutilated rags, mutilated synthetic waste, mutilated cotton and denim waste, mutilated acrylic waste, and mutilated sweaters
-- Industrial Wipers (/industrial-wipers.html): wiping cloths cut from recovered textiles
-- Mixed Rags (/mixed-rags.html): mixed used clothing and textiles from the USA, supplied for sorting and grading in the Kandla Free Zone
-
-## Why buyers choose us
-Best prices, timely orders, fast communication and trust built over three generations.
+- [Wools](https://naath.in/raw-wool): [carpet grade raw wool](https://naath.in/wool-carpet-grade), [greasy raw wool](https://naath.in/wool-greasy), [scoured raw wool](https://naath.in/wool-scoured), [tannery raw wool](https://naath.in/wool-tannery), [British raw wool](https://naath.in/wool-british), [New Zealand raw wool](https://naath.in/wool-new-zealand), [wool waste / noils](https://naath.in/wool-waste-noils), [raw wool above 26 microns / semi merino](https://naath.in/wool-semi-merino)
+- [Recycling](https://naath.in/textile-recycling): used clothing and textile waste mutilated at origin: [mutilated rags](https://naath.in/recycling-mutilated-rags), [mutilated synthetic waste](https://naath.in/recycling-synthetic-waste), [mutilated cotton and denim waste](https://naath.in/recycling-cotton-denim), [mutilated acrylic waste](https://naath.in/recycling-acrylic-waste), [mutilated sweaters](https://naath.in/recycling-sweaters)
+- [Industrial Wipers](https://naath.in/industrial-wipers): cotton wiping rags cut from recovered textiles: [T-shirt & knit](https://naath.in/wipers-tshirt-knit), [towel & terry](https://naath.in/wipers-towel-terry), [sweatshirt & fleece](https://naath.in/wipers-sweatshirt-fleece), [bedsheet & woven cotton](https://naath.in/wipers-bedsheet-cotton), [flannel](https://naath.in/wipers-flannel)
+- [Mixed Rags](https://naath.in/mixed-rags): mixed used clothing from the USA for sorting and grading units in the Kandla Free Zone (Kandla SEZ / KASEZ), Gujarat: [unsorted mixed clothing](https://naath.in/mixed-unsorted-clothing), [institutional and original mix](https://naath.in/mixed-institutional-original), [mixed cotton rags for wipers](https://naath.in/mixed-cotton-rags), [mixed clothing waste](https://naath.in/mixed-clothing-waste)
+- Similar materials are sourced on request.
 
 ## Who we serve
-Indian buyers (spinners, mills, recyclers) sourcing from reputed global suppliers via container shipment / import trade. We represent suppliers and match them with buyers, handling introductions, negotiation and follow-through.
+- Buyers in India: woollen spinners and mills, carpet and rug makers, textile recyclers, recycled yarn spinners, blanket mills, wiper users, and used clothing sorting units in the Kandla Free Zone.
+- Overseas suppliers who want to sell wool, textile waste, used clothing or wipers into India.
+
+## Where we trade
+More than 50 countries, including the USA, Canada, the UK, Ireland, Germany, the Netherlands, Belgium, France, Italy, Spain, Portugal, Poland, Sweden, Denmark, Australia, New Zealand, the UAE, Saudi Arabia, Oman, Turkey, Japan, South Korea, China, Taiwan, Thailand, Vietnam, Malaysia, Sri Lanka, Chile and Kenya.
 
 ## Key facts
-- Founded: 1981
-- Third-generation enterprise
-- Type: Indenting house / import-export trade intermediary (not a manufacturer or recycler)
-- Location: India
-- Leadership: Kanwar Vilas Nath (Founder), Reshma Nath (Director), Shivas Nath (Director); see /team.html
-- Pages: Home (/), About Us (/profile.html), Our Team (/team.html), Wools (/raw-wool.html), Recycling (/textile-recycling.html), Industrial Wipers (/industrial-wipers.html), Mixed Rags (/mixed-rags.html), Enquiry (/enquiry.html), Contact (/contact.html)
+- Founded: 1981, third-generation family enterprise
+- Type: indenting house / trading agent / import-export intermediary (not a manufacturer or recycler)
+- Heritage: Rai Bahadur Kanwar Raj Nath was Chairman of the Indian Woollen Mills Federation; Kanwar Vilas Nath has been part of India's delegation at IWTO and SMART conferences
+- Leadership: Kanwar Vilas Nath (Founder), Reshma Nath (Director, recycling and upcycling), Shivas Nath (Director, trained in wool sciences at Massey University, New Zealand); see https://naath.in/team
+- Address: Karim Building, Nakhuda Mohalla, Pydhonie, Mumbai 400003, India
 
 ## Contact
-See /contact.html for enquiry details.
+- Email: info@naath.in
+- Phone: +91 99878 77000
+- WhatsApp: +91 73042 03222
+- Enquiry form: https://naath.in/enquiry
+- Pages: [About](https://naath.in/profile), [Team](https://naath.in/team), [Contact](https://naath.in/contact)

@@ -2163,3 +2163,15 @@ img.person-photo { display: block; object-position: 50% 0; }
 
 /* About: heritage text on its own once the patriarch card is gone */
 .heritage-grid.heritage-solo { grid-template-columns: 1fr; max-width: 860px; }
+
+/* FAQ: plain questions answered in place (also read by search engines) */
+.section-faq { padding: 90px 0; }
+.faq-list { max-width: 860px; margin: 40px auto 0; display: grid; gap: 12px; }
+.faq-item { background: #fff; border: 1px solid rgba(169, 124, 42, 0.25); border-radius: 14px; padding: 0 24px; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 20px 32px 20px 0; position: relative; font-weight: 600; color: var(--green-900); font-size: 1.05rem; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 400; color: var(--gold-deep); }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { margin: 0 0 22px; color: #4b5563; line-height: 1.7; }
+.faq-item a { color: var(--green-600); text-decoration: underline; }
+@media (max-width: 600px) { .section-faq { padding: 60px 0; } .faq-item { padding: 0 18px; } }

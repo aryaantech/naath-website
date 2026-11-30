@@ -1,127 +1,189 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://naath.in/</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/profile.html</loc>
+    <loc>https://naath.in/raw-wool</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/textile-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/industrial-wipers</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/mixed-rags</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://naath.in/images/covers/mixed-rags.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/profile</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/team</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/contact</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/enquiry</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/mixed-clothing-waste</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/team.html</loc>
-    <priority>0.6</priority>
+    <loc>https://naath.in/mixed-cotton-rags</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/raw-wool.html</loc>
-    <priority>0.9</priority>
+    <loc>https://naath.in/mixed-institutional-original</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/textile-recycling.html</loc>
-    <priority>0.9</priority>
+    <loc>https://naath.in/mixed-unsorted-clothing</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/industrial-wipers.html</loc>
-    <priority>0.9</priority>
+    <loc>https://naath.in/recycling-acrylic-waste</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/mixed-rags.html</loc>
-    <priority>0.9</priority>
+    <loc>https://naath.in/recycling-cotton-denim</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-british.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/recycling-mutilated-rags</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-carpet-grade.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/recycling-sweaters</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-greasy.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/recycling-synthetic-waste</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/hero-2.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-new-zealand.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wipers-bedsheet-cotton</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-scoured.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wipers-flannel</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-semi-merino.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wipers-sweatshirt-fleece</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-tannery.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wipers-towel-terry</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wool-waste-noils.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wipers-tshirt-knit</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/covers/wipers.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/recycling-acrylic-waste.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-british</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/recycling-cotton-denim.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-carpet-grade</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/recycling-mutilated-rags.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-greasy</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/recycling-sweaters.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-new-zealand</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/recycling-synthetic-waste.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-scoured</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/enquiry.html</loc>
-    <priority>0.6</priority>
+    <loc>https://naath.in/wool-semi-merino</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/contact.html</loc>
-    <priority>0.6</priority>
+    <loc>https://naath.in/wool-tannery</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://naath.in/wipers-tshirt-knit.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/wipers-towel-terry.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/wipers-sweatshirt-fleece.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/wipers-bedsheet-cotton.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/wipers-flannel.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/mixed-unsorted-clothing.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/mixed-institutional-original.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/mixed-cotton-rags.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://naath.in/mixed-clothing-waste.html</loc>
-    <priority>0.8</priority>
+    <loc>https://naath.in/wool-waste-noils</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
   </url>
 </urlset>

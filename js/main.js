@@ -267,7 +267,7 @@
     const number = (wa.dataset.number || "").replace(/\D/g, "");
     if (number) {
       // on a product page, name the product in the opening message
-      const onProduct = document.querySelector('a[href*="enquiry.html?product="]') && document.querySelector(".page-hero h1");
+      const onProduct = document.querySelector('a[href*="enquiry?product="]') && document.querySelector(".page-hero h1");
       const product = onProduct ? document.querySelector(".page-hero h1").textContent.trim().replace(/\.$/, "") : "";
       const message = product
         ? "Hello Naath Industries, I came across your website and would like to enquire about " + product + ". Please share more details."
@@ -334,7 +334,7 @@
       show(i);
     };
 
-    // product pages link here as enquiry.html?product=Wools etc.
+    // product pages link here as /enquiry?product=Wools etc.
     const preset = new URLSearchParams(window.location.search).get("product");
     const presetInput = preset && [...form.querySelectorAll('[name="product"]')].find((r) => r.value === preset);
     if (presetInput) presetInput.checked = true;
