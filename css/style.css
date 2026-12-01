@@ -2175,3 +2175,7 @@ img.person-photo { display: block; object-position: 50% 0; }
 .faq-item p { margin: 0 0 22px; color: #4b5563; line-height: 1.7; }
 .faq-item a { color: var(--green-600); text-decoration: underline; }
 @media (max-width: 600px) { .section-faq { padding: 60px 0; } .faq-item { padding: 0 18px; } }
+
+/* Address links to Google Maps */
+a.address-link { white-space: normal; color: inherit; text-decoration: underline; text-decoration-color: rgba(201, 168, 106, 0.55); text-underline-offset: 3px; transition: color 0.25s, text-decoration-color 0.25s; }
+a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; }
