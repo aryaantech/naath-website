@@ -397,7 +397,7 @@
         form.hidden = false;
         success.hidden = true;
         send.disabled = false;
-        note.innerHTML = 'Sorry, your enquiry could not be sent. Please email <a href="mailto:' + form.dataset.email + '">' + form.dataset.email + "</a> or message us on WhatsApp.";
+        note.innerHTML = 'Sorry, your enquiry could not be sent. Please email <a href="mailto:' + form.dataset.fallback + '">' + form.dataset.fallback + "</a> or message us on WhatsApp.";
       };
 
       // the mail service can be slow, so thank the visitor after a short wait
