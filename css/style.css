@@ -2310,15 +2310,14 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
 .hs-board.is-busy .hs-parts > div { opacity: 0.35; }
 .hs-material { margin-top: 16px; font-family: var(--font-display); font-size: 1.25rem; color: var(--cream); min-height: 1.6em; transition: opacity 0.25s, transform 0.25s; }
 .hs-material.out { opacity: 0; transform: translateY(6px); }
-.hs-sea { position: relative; height: 62px; margin: 10px -24px 0; overflow: hidden; border-top: 1px dashed rgba(250, 247, 240, 0.12); }
+.hs-sea { position: relative; height: 70px; margin: 10px -24px 0; overflow: hidden; border-top: 1px dashed rgba(250, 247, 240, 0.12); }
 .hs-waves {
-  position: absolute; left: 0; right: 0; bottom: 0; height: 22px; opacity: 0.5;
-  background: repeating-linear-gradient(90deg, transparent 0 10px, rgba(52, 211, 153, 0.5) 10px 22px);
-  -webkit-mask: radial-gradient(14px 8px at 50% 0, transparent 98%, #000) 0 0 / 28px 22px repeat-x;
-  mask: radial-gradient(14px 8px at 50% 0, transparent 98%, #000) 0 0 / 28px 22px repeat-x;
-  animation: hsWaves 3s linear infinite;
+  position: absolute; left: 0; right: 0; bottom: 4px; height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14' viewBox='0 0 56 14'%3E%3Cpath d='M0 7 Q14 0 28 7 T56 7' fill='none' stroke='%2334d399' stroke-opacity='.55' stroke-width='2'/%3E%3C/svg%3E") repeat-x 0 0 / 56px 14px;
+  animation: hsWaves 2.4s linear infinite;
 }
-@keyframes hsWaves { to { background-position: 44px 0; -webkit-mask-position: 28px 0; mask-position: 28px 0; } }
+.hs-waves::after { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 14px; opacity: 0.45; background: inherit; animation: hsWaves 3.6s linear infinite reverse; }
+@keyframes hsWaves { to { background-position: 56px 0; } }
 .hs-ship { position: absolute; bottom: 12px; left: -130px; width: 110px; animation: hsSail 14s linear infinite; }
 @keyframes hsSail { 0% { left: -130px; transform: translateY(0) rotate(0); } 25% { transform: translateY(-3px) rotate(-1.5deg); } 50% { transform: translateY(0) rotate(0); } 75% { transform: translateY(-3px) rotate(1.5deg); } 100% { left: 100%; transform: translateY(0) rotate(0); } }
 .hs-port { position: absolute; right: 16px; top: 10px; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
