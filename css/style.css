@@ -2218,6 +2218,22 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   .dx-list { grid-template-columns: 1fr; }
 }
 .section-dx { scroll-margin-top: 70px; }
-.jump-link svg { transition: transform 0.3s var(--ease-out); }
-.jump-link:hover svg { transform: translateY(3px); }
-@media (max-width: 600px) { .btn-row { gap: 16px 22px; } }
+
+/* Secondary product buttons */
+.btn-sub { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; }
+.btn-outline { background: var(--white); color: var(--green-900); border: 1.5px solid rgba(11, 61, 46, 0.35); padding: 11px 22px; border-radius: 14px; text-align: left; box-shadow: 0 4px 14px -8px rgba(6, 37, 27, 0.25); }
+.btn-outline:hover { border-color: var(--green-900); background: var(--green-900); color: var(--cream); transform: translateY(-2px); }
+.btn-outline svg { color: var(--gold-deep); }
+.btn-outline:hover svg { color: var(--gold); }
+.btn-soft { border-color: rgba(169, 124, 42, 0.45); }
+.btn-two { display: flex; flex-direction: column; line-height: 1.25; }
+.btn-two small { font-size: 0.78rem; font-weight: 500; color: var(--ink-soft); margin-top: 2px; }
+.btn-outline:hover .btn-two small { color: rgba(250, 247, 240, 0.75); }
+.btn-details:hover .btn-ico-down { transform: translateY(3px); }
+.btn-row:has(.btn-sub) { gap: 14px; }
+@media (max-width: 600px) {
+  .btn-row:has(.btn-sub) > .btn { width: 100%; justify-content: center; }
+  .btn-sub { flex-direction: column; }
+  .btn-sub .btn { width: 100%; justify-content: space-between; }
+  .btn-sub .btn-details { justify-content: flex-start; }
+}
