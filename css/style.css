@@ -2365,3 +2365,17 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   .ex-steps::before { left: 29px; }
   .ex-intro .btn { width: 100%; justify-content: center; }
 }
+
+/* Mixed Rags: Kandla section, institutional vs credential cards */
+.ic-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+.ic-card { padding: 18px 18px 16px; border-radius: var(--radius-sm); border: 1px solid rgba(250, 247, 240, 0.14); background: rgba(250, 247, 240, 0.04); display: flex; flex-direction: column; }
+.ic-card.ic-main { border-color: rgba(212, 169, 78, 0.6); background: rgba(212, 169, 78, 0.1); }
+.ic-tag { align-self: flex-start; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: rgba(250, 247, 240, 0.55); }
+.ic-main .ic-tag { color: var(--gold); }
+.ic-card h3 { font-family: var(--font-display); font-size: 1.2rem; color: var(--cream); margin: 6px 0 6px; }
+.ic-card p { font-size: 0.88rem; line-height: 1.6; color: rgba(250, 247, 240, 0.7); margin: 0 0 12px; }
+.ic-card a { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 0.84rem; font-weight: 600; color: var(--cream); }
+.ic-card a svg { width: 15px; height: 15px; transition: transform 0.2s; }
+.ic-card a:hover svg { transform: translateX(3px); }
+.ic-main a { color: var(--gold); }
+@media (max-width: 600px) { .ic-cards { grid-template-columns: 1fr; } }
