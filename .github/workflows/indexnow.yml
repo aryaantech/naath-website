@@ -1,0 +1,67 @@
+name: IndexNow ping
+
+# Tells Bing, Yandex, Seznam, Naver and others (via IndexNow) which pages
+# changed, right after Cloudflare deploys them. Runs on every push to main
+# that touches a page. Run it by hand ("Run workflow") with "all" to submit
+# every URL in the sitemap.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemap"
+        type: boolean
+        default: true
+
+env:
+  HOST: naath.in
+  KEY: c1d77c4a7f022a17521fe9fa7d06127f
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Work out which URLs to submit
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then
+            grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > urls.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.html' \
+              | sed -e 's#^index\.html$##' -e 's#\.html$##' \
+              | sed "s#^#https://$HOST/#" > urls.txt
+            # Only submit pages that are listed in the sitemap
+            grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > sitemap_urls.txt
+            grep -Fxf sitemap_urls.txt urls.txt > keep.txt || true
+            mv keep.txt urls.txt
+          fi
+          echo "URLs to submit:"; cat urls.txt
+
+      - name: Wait for Cloudflare to deploy
+        if: hashFiles('urls.txt') != ''
+        run: |
+          sleep 60
+          for i in $(seq 1 20); do
+            if curl -fsS "https://$HOST/$KEY.txt" | grep -q "$KEY"; then exit 0; fi
+            sleep 15
+          done
+          echo "Key file not live"; exit 1
+
+      - name: Submit to IndexNow
+        run: |
+          if [ ! -s urls.txt ]; then echo "Nothing to submit"; exit 0; fi
+          list=$(jq -R . urls.txt | jq -s .)
+          body=$(jq -n --arg host "$HOST" --arg key "$KEY" --argjson urls "$list" \
+            '{host: $host, key: $key, keyLocation: "https://\($host)/\($key).txt", urlList: $urls}')
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow replied $code"; cat resp.txt
+          case "$code" in 200|202) ;; *) exit 1 ;; esac
