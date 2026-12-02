@@ -93,12 +93,37 @@
     </div>
   </header>
 
-  <section class="page-hero">
-    <img class="hero-art" src="images/decor/lambs.webp" alt="" aria-hidden="true" />
-    <div class="container">
-      <div class="crumb"><a href="/">Home</a> / Key Products / Wools</div>
-      <h1>Wools.</h1>
-      <p class="lead">We connect Indian spinners and mills with trusted suppliers of raw wool and wool wastes around the world.</p>
+  <section class="page-hero hs-hero">
+    <div class="container hs-hero-grid">
+      <div>
+        <div class="crumb"><a href="/">Home</a> / Key Products / Wools</div>
+        <h1>Wools.</h1>
+        <p class="lead">We connect Indian spinners and mills with trusted suppliers of raw wool and wool wastes around the world.</p>
+      </div>
+      <div class="hs-board wl-board" aria-hidden="true">
+        <div class="hs-board-top"><span>Wool grade</span><span class="hs-board-live"><i></i>Matching</span></div>
+        <div class="wl-name" id="wlName">Carpet grade wool</div>
+        <div class="wl-desc" id="wlDesc">Coarse, springy fibre that gives carpets bulk</div>
+        <div class="wl-scale">
+          <div class="wl-track"><span class="wl-band" id="wlBand"></span></div>
+          <div class="wl-ticks"><span>18</span><span>22</span><span>26</span><span>30</span><span>34</span><span>40</span></div>
+          <div class="wl-ends"><span>Fine</span><b id="wlMic">Above 30 microns</b><span>Strong</span></div>
+        </div>
+        <div class="wl-uses"><small>Used for</small><span id="wlUse1">Carpet &amp; rug yarn</span><span id="wlUse2">Durries &amp; felts</span></div>
+        <div class="wl-yarn">
+          <svg viewBox="0 0 400 64" preserveAspectRatio="xMidYMid meet" fill="none">
+            <path class="wl-strand wl-s1" d="M-10 38 C30 22 60 52 100 36 S170 18 210 36 S280 52 330 32"/>
+            <path class="wl-strand wl-s2" d="M-10 30 C40 46 70 20 110 32 S180 48 220 30 S290 18 330 34"/>
+            <circle class="wl-fluff f1" cx="40" cy="20" r="3"/><circle class="wl-fluff f2" cx="120" cy="50" r="2.5"/><circle class="wl-fluff f3" cx="200" cy="16" r="2"/><circle class="wl-fluff f4" cx="260" cy="48" r="3"/>
+            <g class="wl-spool">
+              <rect x="336" y="4" width="44" height="6" rx="2" fill="#d4a94e"/>
+              <rect x="336" y="54" width="44" height="6" rx="2" fill="#d4a94e"/>
+              <rect x="340" y="10" width="36" height="44" rx="3" fill="#faf7f0"/>
+              <defs><clipPath id="wlClip"><rect x="340" y="10" width="36" height="44" rx="3"/></clipPath></defs><g clip-path="url(#wlClip)"><g class="wl-wind"><path d="M340 4h36M340 10h36M340 16h36M340 22h36M340 28h36M340 34h36M340 40h36M340 46h36M340 52h36" stroke="#d9d0bd" stroke-width="2"/></g></g>
+            </g>
+          </svg>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -309,6 +334,54 @@
   </a>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+  (function () {
+    var G = [
+      ["Carpet grade wool", "Coarse, springy fibre that gives carpets bulk", 30, 40, "Above 30 microns", "Carpet &amp; rug yarn", "Durries &amp; felts"],
+      ["Greasy wool", "Fleece as shorn, before any washing", 18, 40, "Any micron, matched to your order", "Mills with scouring lines", "Carpet yarn"],
+      ["Scoured wool", "Washed at origin, ready for carding", 18, 40, "Any micron, matched to your order", "Woollen spinners", "Blanket mills"],
+      ["New Zealand wool", "Bright, strong crossbred wool", 30, 40, "Typically above 30 microns", "Carpet yarn", "Upholstery &amp; bedding"],
+      ["Semi merino wool", "Softer than carpet grades, sturdier than merino", 26, 30, "Above 26 microns", "Knitwear yarn", "Blankets &amp; shawls"],
+      ["British wool", "Bulk, resilience and character", 30, 40, "Mostly strong crossbred", "Carpet yarn", "Tweed &amp; blankets"],
+      ["Tannery wool", "Pulled from skins before tanning", 18, 40, "Any micron, matched to your order", "Carpet yarn", "Felt &amp; non-wovens"],
+      ["Wool waste &amp; noils", "Short fibres combed out for worsted spinning", 18, 40, "Any micron, matched to your order", "Woollen yarn", "Blankets &amp; felt"]
+    ];
+    var $ = function (id) { return document.getElementById(id); };
+    var name = $("wlName"); if (!name) return;
+    var board = name.closest(".wl-board"), band = $("wlBand");
+    function place(g) {
+      var lo = (g[2] - 18) / 22 * 100, hi = (g[3] - 18) / 22 * 100;
+      band.style.left = lo + "%"; band.style.width = (hi - lo) + "%";
+      band.classList.toggle("any", g[2] === 18);
+    }
+    place(G[0]);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var chars = "abcdefghijklmnopqrstuvwxyz", i = 0;
+    function scramble(target) {
+      var plain = target.replace(/&amp;/g, "&"), n = 0, steps = 14;
+      var timer = setInterval(function () {
+        n++;
+        var out = "";
+        for (var k = 0; k < plain.length; k++) {
+          if (plain[k] === " " || k < (n / steps) * plain.length) out += plain[k];
+          else out += chars[Math.floor(Math.random() * 26)];
+        }
+        name.textContent = out;
+        if (n >= steps) { clearInterval(timer); name.textContent = plain; }
+      }, 45);
+    }
+    setInterval(function () {
+      i = (i + 1) % G.length; var g = G[i];
+      board.classList.add("is-busy");
+      scramble(g[0]); place(g);
+      setTimeout(function () {
+        $("wlDesc").innerHTML = g[1]; $("wlMic").innerHTML = g[4];
+        $("wlUse1").innerHTML = g[5]; $("wlUse2").innerHTML = g[6];
+        board.classList.remove("is-busy");
+      }, 320);
+    }, 3800);
+  })();
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
