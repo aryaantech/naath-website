@@ -2237,3 +2237,29 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   .btn-sub .btn { width: 100%; justify-content: space-between; }
   .btn-sub .btn-details { justify-content: flex-start; }
 }
+
+/* Guide pages: code table */
+.section-hs .hs-wrap { max-width: 980px; }
+.section-hs .section-title { margin-bottom: 12px; }
+.hs-table-wrap { margin-top: 32px; background: var(--white); border-radius: var(--radius); border: 1px solid rgba(11, 61, 46, 0.08); box-shadow: 0 10px 40px -18px rgba(6, 37, 27, 0.18); overflow: hidden; }
+.hs-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.hs-table th { text-align: left; font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-deep); font-weight: 600; padding: 18px 22px; background: var(--cream-2); }
+.hs-table td { padding: 15px 22px; border-top: 1px solid rgba(11, 61, 46, 0.08); color: var(--ink-soft); vertical-align: top; }
+.hs-table td.hs-code { font-weight: 700; color: var(--green-900); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hs-table td a { color: var(--green-600); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.hs-table tbody tr:hover td { background: rgba(212, 169, 78, 0.06); }
+.hs-note { margin-top: 22px; padding: 16px 20px; border-left: 3px solid var(--gold); background: var(--white); border-radius: 0; color: var(--ink-soft); font-size: 0.93rem; line-height: 1.65; }
+.hs-note strong { color: var(--green-900); }
+.hs-btns { margin-top: 30px; }
+@media (max-width: 640px) {
+  .hs-table thead { display: none; }
+  .hs-table, .hs-table tbody, .hs-table tr, .hs-table td { display: block; width: 100%; }
+  .hs-table tr { padding: 14px 18px; border-top: 1px solid rgba(11, 61, 46, 0.08); }
+  .hs-table tr:first-child { border-top: none; }
+  .hs-table td { border: none; padding: 2px 0; }
+  .hs-table td.hs-code { font-size: 1.1rem; margin-top: 4px; }
+  .hs-table td[data-label="Material"] { color: var(--ink); font-weight: 500; }
+  .hs-table td[data-label="Naath product"] { font-size: 0.88rem; margin-top: 2px; }
+  .hs-table td[data-label="Naath product"]::before { content: "See: "; color: var(--ink-soft); }
+  .hs-btns > .btn { width: 100%; justify-content: center; }
+}
