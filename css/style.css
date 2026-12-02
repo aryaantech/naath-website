@@ -2379,3 +2379,8 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
 .ic-card a:hover svg { transform: translateX(3px); }
 .ic-main a { color: var(--gold); }
 @media (max-width: 600px) { .ic-cards { grid-template-columns: 1fr; } }
+
+/* Feature sections: icon instead of a number in the step marker */
+.ex-num.ex-ico svg { width: 18px; height: 18px; }
+.ex-step:first-child .ex-num, .ex-step:hover .ex-num { background: var(--gold); color: var(--green-950); }
+.ex-num { transition: background 0.25s, color 0.25s; }
