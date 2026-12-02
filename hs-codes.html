@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#346634" />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Naath Industries" />
   <meta property="og:locale" content="en_IN" />
@@ -27,7 +27,7 @@
   <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://naath.in/#org","name":"Naath Industries Pvt. Ltd.","alternateName":["Naath Industries","Naath"],"url":"https://naath.in/","logo":{"@type":"ImageObject","url":"https://naath.in/images/naath-logo.png","width":512,"height":512},"foundingDate":"1981","description":"Indenting house and trading agent based in Mumbai, India, connecting Indian buyers with reputed global suppliers of raw wool, textile waste for recycling, industrial wipers and mixed rags (used clothing) since 1981.","email":"info@naath.in","telephone":"+91-99878-77000","address":{"@type":"PostalAddress","streetAddress":"Karim Building, 56, Mohamedali Road","addressLocality":"Mumbai","addressRegion":"Maharashtra","postalCode":"400003","addressCountry":"IN"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+91-99878-77000","email":"info@naath.in","areaServed":"Worldwide","availableLanguage":["English","Hindi"]},{"@type":"ContactPoint","contactType":"customer support","telephone":"+91-73042-03222","contactOption":"WhatsApp"}],"areaServed":["IN","Worldwide"],"knowsAbout":["Indenting","Trading agent","Import export","Raw wool","Greasy wool","Scoured wool","Carpet wool","Wool waste","Wool noils","Textile recycling","Textile waste","Mutilated rags","Used clothing","Mixed rags","Industrial wipers","Cotton wiping rags","Kandla Free Zone","Kandla SEZ"],"image":"https://naath.in/images/trade.jpg"},{"@type":"WebSite","@id":"https://naath.in/#website","url":"https://naath.in/","name":"Naath Industries","publisher":{"@id":"https://naath.in/#org"},"inLanguage":"en-IN"},{"@type":"WebPage","@id":"https://naath.in/hs-codes#webpage","url":"https://naath.in/hs-codes","name":"HS Codes for Wool, Textile Waste, Used Clothing & Wipers (India) | Naath Industries","description":"A clear guide to HS codes for raw wool, wool waste, cotton and synthetic waste, used clothing, rags and industrial wipers, for importers and exporters in India.","isPartOf":{"@id":"https://naath.in/#website"},"about":{"@id":"https://naath.in/#org"},"breadcrumb":{"@id":"https://naath.in/hs-codes#breadcrumb"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","@id":"https://naath.in/hs-codes#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://naath.in/"},{"@type":"ListItem","position":2,"name":"HS codes guide","item":"https://naath.in/hs-codes"}]},{"@type":"FAQPage","@id":"https://naath.in/hs-codes#faq","mainEntity":[{"@type":"Question","name":"What is the HS code for used clothing?","acceptedAnswer":{"@type":"Answer","text":"Worn clothing and other worn articles are classified under HS 6309.00. Once garments are mutilated so they can no longer be worn, they are usually classified as rags under 6310."}},{"@type":"Question","name":"What is the HS code for raw wool?","acceptedAnswer":{"@type":"Answer","text":"Raw wool that is not carded or combed falls under heading 5101: greasy shorn wool is 5101.11, scoured shorn wool is 5101.21, and carbonised wool is 5101.30."}},{"@type":"Question","name":"What is the HS code for mutilated rags?","acceptedAnswer":{"@type":"Answer","text":"Mutilated rags are usually classified under heading 6310, as 6310.10 when sorted and 6310.90 otherwise."}},{"@type":"Question","name":"What is the HS code for industrial wipers?","acceptedAnswer":{"@type":"Answer","text":"Wipers cut from used textiles are usually classified as rags under 6310. Cleaning cloths made up from new fabric are generally classified under 6307.10."}},{"@type":"Question","name":"What is the HS code for wool noils?","acceptedAnswer":{"@type":"Answer","text":"Noils of wool are classified under 5103.10, and other wool waste under 5103.20."}},{"@type":"Question","name":"Does Naath only trade under these codes?","acceptedAnswer":{"@type":"Answer","text":"No. These are the codes most common in our trade, but we handle wools, textile waste for recycling, industrial wipers and mixed rags across many classifications. The right code always depends on the exact material."}}]}]}
   </script>
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -93,12 +93,30 @@
     </div>
   </header>
 
-  <section class="page-hero">
-    <img class="hero-art" src="images/decor/lambs.webp" alt="" aria-hidden="true" />
-    <div class="container">
-      <div class="crumb"><a href="/">Home</a> / Guides / HS Codes</div>
-      <h1>HS codes for wool, textile waste, used clothing and wipers.</h1>
-      <p class="lead">A plain guide to the customs codes most used in our trade, for importers, exporters, customs agents and overseas suppliers.</p>
+  <section class="page-hero hs-hero">
+    <div class="container hs-hero-grid">
+      <div>
+        <div class="crumb"><a href="/">Home</a> / Guides / HS Codes</div>
+        <h1>HS codes for wool, textile waste, used clothing and wipers.</h1>
+        <p class="lead">A plain guide to the customs codes most used in our trade, for importers, exporters, customs agents and overseas suppliers.</p>
+      </div>
+      <div class="hs-board" aria-hidden="true">
+        <div class="hs-board-top"><span>HS code</span><span class="hs-board-live"><i></i>Decoding</span></div>
+        <div class="hs-digits" id="hsDigits">
+          <span class="hs-d g1">6</span><span class="hs-d g1">3</span><span class="hs-d g2">0</span><span class="hs-d g2">9</span><span class="hs-dot">.</span><span class="hs-d g3">0</span><span class="hs-d g3">0</span>
+        </div>
+        <div class="hs-parts">
+          <div class="p1"><b id="hsCh">63</b><small>Chapter</small></div>
+          <div class="p2"><b id="hsHd">6309</b><small>Heading</small></div>
+          <div class="p3"><b id="hsSub">.00</b><small>Subheading</small></div>
+        </div>
+        <div class="hs-material" id="hsMat">Worn clothing</div>
+        <div class="hs-sea">
+          <svg class="hs-ship" viewBox="0 0 120 44" fill="none"><rect x="30" y="6" width="16" height="10" rx="1.5" fill="#d4a94e"/><rect x="48" y="6" width="16" height="10" rx="1.5" fill="#34d399"/><rect x="66" y="6" width="16" height="10" rx="1.5" fill="#d4a94e"/><rect x="39" y="-5" width="16" height="10" rx="1.5" fill="#34d399" transform="translate(0 0)"/><rect x="57" y="-5" width="16" height="10" rx="1.5" fill="#faf7f0" opacity=".85"/><rect x="88" y="0" width="12" height="16" rx="2" fill="#faf7f0"/><path d="M8 18h104l-12 16H22z" fill="#faf7f0"/><path d="M22 34h78" stroke="#06251b" stroke-width="2"/></svg>
+          <div class="hs-waves"></div>
+          <span class="hs-port">&#9679; India</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -302,6 +320,7 @@
             <a href="/">Home</a>
             <a href="/profile">About Us</a>
             <a href="/team">Our Team</a>
+            <a href="/hs-codes">HS Codes Guide</a>
           </div>
         </div>
         <div>
@@ -337,6 +356,42 @@
   </a>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+  (function () {
+    var codes = [
+      ["6309.00", "Worn clothing"], ["5101.11", "Greasy shorn wool"], ["6310.10", "Sorted rags and wipers"],
+      ["5103.10", "Wool noils"], ["5505.10", "Synthetic fibre waste"], ["5101.21", "Scoured shorn wool"],
+      ["6310.90", "Mixed rags, unsorted"], ["5202.10", "Cotton yarn waste"]
+    ];
+    var box = document.getElementById("hsDigits");
+    if (!box) return;
+    var digits = box.querySelectorAll(".hs-d");
+    var mat = document.getElementById("hsMat"), ch = document.getElementById("hsCh"), hd = document.getElementById("hsHd"), sub = document.getElementById("hsSub");
+    var board = box.closest(".hs-board");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var i = 0;
+    function show(code, name) {
+      var d = code.replace(".", "");
+      board.classList.add("is-busy");
+      mat.classList.add("out");
+      digits.forEach(function (el, k) {
+        var steps = 5 + k * 2, n = 0;
+        var timer = setInterval(function () {
+          n++;
+          el.classList.remove("flip"); void el.offsetWidth; el.classList.add("flip");
+          if (n >= steps) { clearInterval(timer); el.textContent = d[k]; if (k === digits.length - 1) done(code, name); }
+          else el.textContent = Math.floor(Math.random() * 10);
+        }, 55);
+      });
+    }
+    function done(code, name) {
+      ch.textContent = code.slice(0, 2); hd.textContent = code.slice(0, 4); sub.textContent = code.slice(4);
+      mat.textContent = name; mat.classList.remove("out");
+      board.classList.remove("is-busy");
+    }
+    setInterval(function () { i = (i + 1) % codes.length; show(codes[i][0], codes[i][1]); }, 3400);
+  })();
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
