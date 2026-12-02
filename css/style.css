@@ -2217,3 +2217,7 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   .dx-body { font-size: 0.92rem; padding-bottom: 18px; }
   .dx-list { grid-template-columns: 1fr; }
 }
+.section-dx { scroll-margin-top: 70px; }
+.jump-link svg { transition: transform 0.3s var(--ease-out); }
+.jump-link:hover svg { transform: translateY(3px); }
+@media (max-width: 600px) { .btn-row { gap: 16px 22px; } }
