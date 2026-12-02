@@ -2179,3 +2179,15 @@ img.person-photo { display: block; object-position: 50% 0; }
 /* Address links to Google Maps */
 a.address-link { white-space: normal; color: inherit; text-decoration: underline; text-decoration-color: rgba(201, 168, 106, 0.55); text-underline-offset: 3px; transition: color 0.25s, text-decoration-color 0.25s; }
 a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; }
+
+/* Product detail sections */
+.section-detail { background: var(--cream-2); }
+.detail-lead { max-width: 760px; margin: 14px auto 0; }
+.detail-cards { margin-top: 44px; }
+.detail-cards .info-card a { color: var(--green-600); text-decoration: underline; }
+.detail-list { display: grid; gap: 8px; margin-top: 4px; }
+.detail-list li { position: relative; padding-left: 16px; font-size: 0.93rem; color: var(--ink-soft); }
+.detail-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.also-known { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 40px; }
+.also-known span { font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; background: var(--white); border: 1px solid rgba(169, 124, 42, 0.25); color: var(--ink-soft); }
+.also-known .also-known-label { background: none; border: none; font-weight: 600; color: var(--green-900); }
