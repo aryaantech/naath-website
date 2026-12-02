@@ -371,6 +371,7 @@
         Product: data.product,
         Requirement: data.message,
         _replyto: data.email,
+        ...(form.dataset.cc ? { _cc: form.dataset.cc } : {}),
       };
       const sending = document.getElementById("formSending");
       const card = form.closest(".form-card");
