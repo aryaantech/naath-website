@@ -2180,14 +2180,40 @@ img.person-photo { display: block; object-position: 50% 0; }
 a.address-link { white-space: normal; color: inherit; text-decoration: underline; text-decoration-color: rgba(201, 168, 106, 0.55); text-underline-offset: 3px; transition: color 0.25s, text-decoration-color 0.25s; }
 a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; }
 
-/* Product detail sections */
-.section-detail { background: var(--cream-2); }
-.detail-lead { max-width: 760px; margin: 14px auto 0; }
-.detail-cards { margin-top: 44px; }
-.detail-cards .info-card a { color: var(--green-600); text-decoration: underline; }
-.detail-list { display: grid; gap: 8px; margin-top: 4px; }
-.detail-list li { position: relative; padding-left: 16px; font-size: 0.93rem; color: var(--ink-soft); }
-.detail-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
-.also-known { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 40px; }
-.also-known span { font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; background: var(--white); border: 1px solid rgba(169, 124, 42, 0.25); color: var(--ink-soft); }
-.also-known .also-known-label { background: none; border: none; font-weight: 600; color: var(--green-900); }
+
+/* Product detail section (compact, accordion) */
+.section-dx { background: var(--cream-2); }
+.dx-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
+.dx-intro { position: sticky; top: 110px; }
+.dx-intro .section-title { margin-bottom: 16px; }
+.dx-lead { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.7; }
+.dx-aka { margin-top: 18px; font-size: 0.88rem; line-height: 1.65; color: var(--ink-soft); }
+.dx-aka strong { color: var(--green-900); font-weight: 600; }
+.dx-btn { margin-top: 26px; }
+.dx-panel { background: var(--white); border-radius: var(--radius); border: 1px solid rgba(11, 61, 46, 0.08); box-shadow: 0 10px 40px -18px rgba(6, 37, 27, 0.18); padding: 8px clamp(20px, 3.5vw, 36px) 12px; }
+.dx-subhead { font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep); font-family: inherit; font-weight: 600; margin: 28px 0 4px; }
+.dx-item { border-bottom: 1px solid rgba(11, 61, 46, 0.09); }
+.dx-group .dx-item:last-child { border-bottom: none; }
+.dx-item summary { cursor: pointer; list-style: none; position: relative; padding: 20px 36px 20px 0; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.08rem; color: var(--green-900); line-height: 1.35; }
+.dx-item summary::-webkit-details-marker { display: none; }
+.dx-item summary::after { content: ""; position: absolute; right: 4px; top: 50%; width: 10px; height: 10px; border-right: 2px solid var(--gold-deep); border-bottom: 2px solid var(--gold-deep); transform: translateY(-70%) rotate(45deg); transition: transform 0.3s; }
+.dx-item[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
+.dx-item summary:hover { color: var(--green-600); }
+.dx-body { padding: 0 0 22px; color: var(--ink-soft); font-size: 0.96rem; line-height: 1.7; }
+.dx-body a { color: var(--green-600); text-decoration: underline; }
+.dx-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; }
+.dx-list li { position: relative; padding-left: 16px; }
+.dx-list li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+@media (max-width: 900px) {
+  .dx-grid { grid-template-columns: 1fr; gap: 28px; }
+  .dx-intro { position: static; }
+}
+@media (max-width: 600px) {
+  .section-dx { padding: 56px 0; }
+  .dx-lead { font-size: 0.95rem; }
+  .dx-btn { display: none; }
+  .dx-panel { padding: 4px 18px 8px; border-radius: var(--radius-sm); }
+  .dx-item summary { font-size: 1rem; padding: 17px 30px 17px 0; }
+  .dx-body { font-size: 0.92rem; padding-bottom: 18px; }
+  .dx-list { grid-template-columns: 1fr; }
+}
