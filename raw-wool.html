@@ -100,29 +100,34 @@
         <h1>Wools.</h1>
         <p class="lead">We connect Indian spinners and mills with trusted suppliers of raw wool and wool wastes around the world.</p>
       </div>
-      <div class="hs-board wl-board" aria-hidden="true">
-        <div class="hs-board-top"><span>Wool grade</span><span class="hs-board-live"><i></i>Matching</span></div>
-        <div class="wl-name" id="wlName">Carpet grade wool</div>
-        <div class="wl-desc" id="wlDesc">Coarse, springy fibre that gives carpets bulk</div>
-        <div class="wl-scale">
-          <div class="wl-track"><span class="wl-band" id="wlBand"></span></div>
-          <div class="wl-ticks"><span>18</span><span>22</span><span>26</span><span>30</span><span>34</span><span>40</span></div>
-          <div class="wl-ends"><span>Fine</span><b id="wlMic">Above 30 microns</b><span>Strong</span></div>
-        </div>
-        <div class="wl-uses"><small>Used for</small><span id="wlUse1">Carpet &amp; rug yarn</span><span id="wlUse2">Durries &amp; felts</span></div>
-        <div class="wl-yarn">
-          <svg viewBox="0 0 400 64" preserveAspectRatio="xMidYMid meet" fill="none">
-            <path class="wl-strand wl-s1" d="M-10 38 C30 22 60 52 100 36 S170 18 210 36 S280 52 330 32"/>
-            <path class="wl-strand wl-s2" d="M-10 30 C40 46 70 20 110 32 S180 48 220 30 S290 18 330 34"/>
-            <circle class="wl-fluff f1" cx="40" cy="20" r="3"/><circle class="wl-fluff f2" cx="120" cy="50" r="2.5"/><circle class="wl-fluff f3" cx="200" cy="16" r="2"/><circle class="wl-fluff f4" cx="260" cy="48" r="3"/>
-            <g class="wl-spool">
-              <rect x="336" y="4" width="44" height="6" rx="2" fill="#d4a94e"/>
-              <rect x="336" y="54" width="44" height="6" rx="2" fill="#d4a94e"/>
-              <rect x="340" y="10" width="36" height="44" rx="3" fill="#faf7f0"/>
-              <defs><clipPath id="wlClip"><rect x="340" y="10" width="36" height="44" rx="3"/></clipPath></defs><g clip-path="url(#wlClip)"><g class="wl-wind"><path d="M340 4h36M340 10h36M340 16h36M340 22h36M340 28h36M340 34h36M340 40h36M340 46h36M340 52h36" stroke="#d9d0bd" stroke-width="2"/></g></g>
-            </g>
-          </svg>
-        </div>
+      <div class="wv-scene" aria-hidden="true">
+        <svg viewBox="0 0 560 280" fill="none">
+          <path class="wv-rail" d="M100 236H490"/>
+          <g class="wv-fluffs" fill="#efe6d2"><circle class="wv-fluff u0" cx="160" cy="110" r="3"/><circle class="wv-fluff u1" cx="240" cy="200" r="2.5"/><circle class="wv-fluff u2" cx="330" cy="100" r="2"/><circle class="wv-fluff u3" cx="420" cy="205" r="3"/><circle class="wv-fluff u4" cx="120" cy="90" r="2"/></g>
+          <!-- sheep -->
+          <g class="wv-legs" fill="#2c3a31"><rect x="72" y="186" width="7" height="26" rx="3"/><rect x="92" y="190" width="7" height="24" rx="3"/><rect x="120" y="190" width="7" height="24" rx="3"/><rect x="140" y="184" width="7" height="26" rx="3"/></g>
+          <g class="wv-fleece" fill="#efe6d2"><circle cx="70" cy="140" r="27"/><circle cx="98" cy="124" r="29"/><circle cx="130" cy="128" r="27"/><circle cx="152" cy="150" r="24"/><circle cx="132" cy="172" r="27"/><circle cx="100" cy="176" r="28"/><circle cx="70" cy="168" r="25"/><circle cx="88" cy="150" r="30"/><circle cx="118" cy="152" r="30"/></g>
+          <g class="wv-head"><ellipse cx="46" cy="140" rx="17" ry="21" fill="#2c3a31"/><ellipse cx="34" cy="126" rx="9" ry="5" fill="#2c3a31" transform="rotate(-25 34 126)"/><circle class="wv-eye" cx="40" cy="136" r="2.6" fill="#efe6d2"/><circle cx="50" cy="122" r="11" fill="#efe6d2"/></g>
+          <!-- loose fibre leaving the fleece -->
+          <g class="wv-fibre">
+            <path d="M168 150 C188 132 200 170 226 150 S262 134 282 150"/>
+            <path class="f2" d="M168 144 C190 160 204 130 228 146 S262 164 282 144"/>
+            <path class="f3" d="M168 156 C186 168 210 138 230 156 S264 140 282 156"/>
+          </g>
+          <g class="wv-bubbles" stroke="#efe6d2"><circle class="wv-bub b0" cx="196" cy="176" r="3.5"/><circle class="wv-bub b1" cx="210" cy="176" r="2.5"/><circle class="wv-bub b2" cx="224" cy="176" r="3"/><circle class="wv-bub b3" cx="204" cy="176" r="2"/><circle class="wv-bub b4" cx="218" cy="176" r="3.5"/></g>
+          <!-- comb -->
+          <g class="wv-comb"><path d="M278 122h28" stroke-width="4"/><path d="M282 126v48"/><path d="M287 126v48"/><path d="M292 126v48"/><path d="M297 126v48"/></g>
+          <!-- straight sliver -->
+          <g class="wv-sliver"><path d="M304 144H386"/><path d="M304 150H386"/><path d="M304 156H386"/></g>
+          <!-- twisted yarn -->
+          <g class="wv-twist">
+            <path d="M386 150 q8 -9 16 0 t16 0 t16 0 t16 0 t8 -4"/>
+            <path class="t2" d="M386 150 q8 9 16 0 t16 0 t16 0 t16 0 t8 4"/>
+          </g>
+          <!-- yarn ball -->
+          <g class="wv-ball"><circle cx="490" cy="150" r="36" fill="#efe6d2"/><g class="wv-wraps"><ellipse cx="490" cy="150" rx="34" ry="12" transform="rotate(0 490 150)"/><ellipse cx="490" cy="150" rx="34" ry="20" transform="rotate(35 490 150)"/><ellipse cx="490" cy="150" rx="34" ry="9" transform="rotate(70 490 150)"/><ellipse cx="490" cy="150" rx="34" ry="22" transform="rotate(110 490 150)"/><ellipse cx="490" cy="150" rx="34" ry="14" transform="rotate(145 490 150)"/><ellipse cx="490" cy="150" rx="34" ry="28" transform="rotate(-20 490 150)"/></g></g>
+          <g class="wv-labels"><g class="wv-stage s0"><circle cx="100" cy="236" r="4"/><text x="100" y="262">Fleece</text></g><g class="wv-stage s1"><circle cx="210" cy="236" r="4"/><text x="210" y="262">Scoured</text></g><g class="wv-stage s2"><circle cx="292" cy="236" r="4"/><text x="292" y="262">Carded</text></g><g class="wv-stage s3"><circle cx="410" cy="236" r="4"/><text x="410" y="262">Spun</text></g><g class="wv-stage s4"><circle cx="490" cy="236" r="4"/><text x="490" y="262">Yarn</text></g></g>
+        </svg>
       </div>
     </div>
   </section>
@@ -334,54 +339,6 @@
   </a>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-  <script>
-  (function () {
-    var G = [
-      ["Carpet grade wool", "Coarse, springy fibre that gives carpets bulk", 30, 40, "Above 30 microns", "Carpet &amp; rug yarn", "Durries &amp; felts"],
-      ["Greasy wool", "Fleece as shorn, before any washing", 18, 40, "Any micron, matched to your order", "Mills with scouring lines", "Carpet yarn"],
-      ["Scoured wool", "Washed at origin, ready for carding", 18, 40, "Any micron, matched to your order", "Woollen spinners", "Blanket mills"],
-      ["New Zealand wool", "Bright, strong crossbred wool", 30, 40, "Typically above 30 microns", "Carpet yarn", "Upholstery &amp; bedding"],
-      ["Semi merino wool", "Softer than carpet grades, sturdier than merino", 26, 30, "Above 26 microns", "Knitwear yarn", "Blankets &amp; shawls"],
-      ["British wool", "Bulk, resilience and character", 30, 40, "Mostly strong crossbred", "Carpet yarn", "Tweed &amp; blankets"],
-      ["Tannery wool", "Pulled from skins before tanning", 18, 40, "Any micron, matched to your order", "Carpet yarn", "Felt &amp; non-wovens"],
-      ["Wool waste &amp; noils", "Short fibres combed out for worsted spinning", 18, 40, "Any micron, matched to your order", "Woollen yarn", "Blankets &amp; felt"]
-    ];
-    var $ = function (id) { return document.getElementById(id); };
-    var name = $("wlName"); if (!name) return;
-    var board = name.closest(".wl-board"), band = $("wlBand");
-    function place(g) {
-      var lo = (g[2] - 18) / 22 * 100, hi = (g[3] - 18) / 22 * 100;
-      band.style.left = lo + "%"; band.style.width = (hi - lo) + "%";
-      band.classList.toggle("any", g[2] === 18);
-    }
-    place(G[0]);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var chars = "abcdefghijklmnopqrstuvwxyz", i = 0;
-    function scramble(target) {
-      var plain = target.replace(/&amp;/g, "&"), n = 0, steps = 14;
-      var timer = setInterval(function () {
-        n++;
-        var out = "";
-        for (var k = 0; k < plain.length; k++) {
-          if (plain[k] === " " || k < (n / steps) * plain.length) out += plain[k];
-          else out += chars[Math.floor(Math.random() * 26)];
-        }
-        name.textContent = out;
-        if (n >= steps) { clearInterval(timer); name.textContent = plain; }
-      }, 45);
-    }
-    setInterval(function () {
-      i = (i + 1) % G.length; var g = G[i];
-      board.classList.add("is-busy");
-      scramble(g[0]); place(g);
-      setTimeout(function () {
-        $("wlDesc").innerHTML = g[1]; $("wlMic").innerHTML = g[4];
-        $("wlUse1").innerHTML = g[5]; $("wlUse2").innerHTML = g[6];
-        board.classList.remove("is-busy");
-      }, 320);
-    }, 3800);
-  })();
-  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
