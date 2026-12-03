@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://naath.in/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://naath.in/enquiry</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
@@ -185,6 +185,13 @@
     <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://naath.in/images/raw-wool.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://naath.in/suppliers</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://naath.in/images/trade.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://naath.in/hs-codes</loc>

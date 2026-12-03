@@ -2414,3 +2414,51 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
 .ex-num.ex-ico svg { width: 18px; height: 18px; }
 .ex-step:first-child .ex-num, .ex-step:hover .ex-num { background: var(--gold); color: var(--green-950); }
 .ex-num { transition: background 0.25s, color 0.25s; }
+
+/* ============================================================
+   Buy or supply: two path cards on the home page
+   ============================================================ */
+.section-paths { padding: clamp(40px, 6vw, 72px) 0 0; }
+.paths-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 28px); }
+.path-card {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column; align-items: flex-start;
+  padding: clamp(28px, 3.6vw, 44px);
+  border-radius: var(--radius);
+  background: var(--cream);
+  border: 1px solid rgba(11, 61, 46, 0.1);
+  color: var(--ink);
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s;
+}
+.path-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.path-card--dark {
+  background: radial-gradient(90% 120% at 100% 0%, rgba(16, 185, 129, 0.18), transparent 60%), var(--green-950);
+  border-color: transparent; color: var(--cream);
+}
+.path-icon {
+  display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
+  background: var(--white); color: var(--gold-deep); border: 1px solid rgba(201, 162, 74, 0.35);
+  margin-bottom: 22px;
+}
+.path-card--dark .path-icon { background: rgba(212, 169, 78, 0.14); color: var(--gold); border-color: rgba(212, 169, 78, 0.35); }
+.path-icon svg { width: 26px; height: 26px; }
+.path-kicker { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep); }
+.path-card--dark .path-kicker { color: var(--gold); }
+.path-card h2 { font-family: var(--font-display); font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--green-900); margin: 8px 0 12px; line-height: 1.15; }
+.path-card--dark h2 { color: var(--cream); }
+.path-card p { color: var(--ink-soft); font-size: 0.98rem; margin-bottom: 26px; flex: 1; }
+.path-card--dark p { color: rgba(250, 247, 240, 0.75); }
+.path-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--green-900); }
+.path-card--dark .path-link { color: var(--gold); }
+.path-link svg { width: 18px; height: 18px; transition: transform 0.3s var(--ease-out); }
+.path-card:hover .path-link svg { transform: translateX(5px); }
+@media (max-width: 760px) { .paths-grid { grid-template-columns: 1fr; } }
+
+/* "Supply this grade?" link under the buttons on product pages */
+.supply-note {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 8px;
+  font-size: 0.92rem; font-weight: 600; color: var(--gold-deep);
+}
+.supply-note span { font-weight: 400; color: var(--ink-soft); }
+.supply-note svg { width: 15px; height: 15px; transition: transform 0.3s var(--ease-out); }
+.supply-note:hover svg { transform: translateX(4px); }
