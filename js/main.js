@@ -297,6 +297,19 @@
     const summary = document.getElementById("wzSummary");
     let current = 0;
 
+    // buyer or supplier: swaps the wording on every step (see [data-for] in the HTML)
+    const card = form.closest(".form-card");
+    const msg = form.querySelector("#f-msg");
+    const setRole = (role) => {
+      const key = role === "Supplier" ? "supplier" : "buyer";
+      card.dataset.role = key;
+      msg.placeholder = msg.dataset["ph" + key[0].toUpperCase() + key.slice(1)];
+    };
+    const params = new URLSearchParams(window.location.search);
+    if ((params.get("type") || "").toLowerCase() === "supplier") form.querySelector('[name="role"][value="Supplier"]').checked = true;
+    setRole(new FormData(form).get("role"));
+    form.querySelectorAll('[name="role"]').forEach((r) => r.addEventListener("change", () => setRole(r.value)));
+
     const show = (i, focus = true) => {
       current = i;
       steps.forEach((s, n) => s.classList.toggle("is-active", n === i));
@@ -311,7 +324,7 @@
       send.hidden = i !== steps.length - 1;
       if (i === steps.length - 1) {
         const d = Object.fromEntries(new FormData(form).entries());
-        summary.textContent = [d.product, d.company, d.email, d.phone].filter(Boolean).join("  ·  ");
+        summary.textContent = [d.role, d.product, d.company, d.email, d.phone].filter(Boolean).join("  ·  ");
       }
       if (focus) {
         const field = steps[i].querySelector("input:not([type=radio]), textarea");
@@ -335,7 +348,7 @@
     };
 
     // product pages link here as /enquiry?product=Wools etc.
-    const preset = new URLSearchParams(window.location.search).get("product");
+    const preset = params.get("product");
     const presetInput = preset && [...form.querySelectorAll('[name="product"]')].find((r) => r.value === preset);
     if (presetInput) presetInput.checked = true;
     show(presetInput ? 1 : 0, false);
@@ -361,20 +374,20 @@
       if (data._honey) return; // filled by a bot
       delete data._honey;
       const payload = {
-        _subject: "New enquiry: " + (data.product || "General") + " | " + (data.company || data.name),
+        _subject: (data.role === "Supplier" ? "SUPPLIER offer: " : "New enquiry: ") + (data.product || "General") + " | " + (data.company || data.name),
         _template: "table",
         _captcha: "false",
+        "Enquiry from": data.role === "Supplier" ? "Supplier (wants to supply through Naath)" : "Buyer",
         Name: data.name,
         Company: data.company,
         Email: data.email,
         Phone: data.phone,
         Product: data.product,
-        Requirement: data.message,
+        [data.role === "Supplier" ? "Offer" : "Requirement"]: data.message,
         _replyto: data.email,
         ...(form.dataset.cc ? { _cc: form.dataset.cc } : {}),
       };
       const sending = document.getElementById("formSending");
-      const card = form.closest(".form-card");
       send.disabled = true;
       note.textContent = "";
       sending.hidden = false;
