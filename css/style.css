@@ -2600,3 +2600,15 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
 .quick-main .pdf-text { margin-left: 22px; }
 .quick-main .pdf-text svg { width: 19px; height: 19px; }
 @media (max-width: 900px) { .quick-main .pdf-text { display: flex; width: fit-content; margin: 18px auto 0; } }
+
+/* Footer icons */
+.footer .f-row { display: flex; align-items: center; gap: 11px; width: fit-content; }
+.footer p.f-row { align-items: flex-start; max-width: none; }
+.footer p.f-row .f-ico { margin-top: 3px; }
+.footer .f-ico { width: 17px; height: 17px; flex: none; color: var(--gold); opacity: 0.9; }
+.footer svg.li-logo.f-ico { width: 16px; height: 16px; margin: 0 0.5px; }
+.footer .f-row:hover .f-ico, .footer p.f-row:hover .f-ico { opacity: 1; }
+.footer-links a.f-row:hover { padding-left: 0; }
+.footer-links a.f-row { transition: color 0.25s, transform 0.25s; }
+.footer-links a.f-row:hover { transform: translateX(4px); }
+.footer-contact a.footer-cta { margin-left: 28px; }
