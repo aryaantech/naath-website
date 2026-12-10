@@ -300,10 +300,12 @@
     // buyer or supplier: swaps the wording on every step (see [data-for] in the HTML)
     const card = form.closest(".form-card");
     const msg = form.querySelector("#f-msg");
+    const price = form.querySelector("#f-price");
     const setRole = (role) => {
       const key = role === "Supplier" ? "supplier" : "buyer";
       card.dataset.role = key;
       msg.placeholder = msg.dataset["ph" + key[0].toUpperCase() + key.slice(1)];
+      if (price) price.placeholder = price.dataset["ph" + key[0].toUpperCase() + key.slice(1)];
     };
     const params = new URLSearchParams(window.location.search);
     if ((params.get("type") || "").toLowerCase() === "supplier") form.querySelector('[name="role"][value="Supplier"]').checked = true;
@@ -369,9 +371,9 @@
     skip.addEventListener("click", () => show(1));
     next.addEventListener("click", () => go(current + 1));
     form.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && e.target.tagName === "INPUT" && current < steps.length - 1) {
-        e.preventDefault();
-        go(current + 1);
+      if (e.key === "Enter" && e.target.tagName === "INPUT") {
+        e.preventDefault(); // on the last step Enter must not send the form by accident
+        if (current < steps.length - 1) go(current + 1);
       }
     });
 
@@ -392,6 +394,7 @@
         Phone: data.phone,
         Product: data.product,
         [data.role === "Supplier" ? "Offer" : "Requirement"]: data.message,
+        [data.role === "Supplier" ? "Price offered" : "Target price"]: data.price,
         _replyto: data.email,
         ...(form.dataset.cc ? { _cc: form.dataset.cc } : {}),
       };

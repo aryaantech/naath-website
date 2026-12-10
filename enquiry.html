@@ -189,10 +189,14 @@
 
           <fieldset class="wz-step" data-step="3">
             <legend class="wz-title"><span data-for="buyer">Anything we should know?</span><span data-for="supplier">What can you offer?</span> <span class="opt-pill">Optional</span></legend>
-            <p class="wz-sub"><span data-for="buyer">Grades, quantities, delivery port or timelines.</span><span data-for="supplier">Grades, origin, monthly quantity and packing.</span> You can leave this blank and send.</p>
+            <p class="wz-sub"><span data-for="buyer">Grades, quantities, target price, delivery port or timelines.</span><span data-for="supplier">Grades, origin, monthly quantity, packing and price.</span> You can leave this blank and send.</p>
             <div class="form-field">
               <label for="f-msg" class="sr-only"><span data-for="buyer">Your requirement</span><span data-for="supplier">Your offer</span></label>
               <textarea id="f-msg" name="message" placeholder="For example: 2 containers of scoured wool, delivery to Kandla in March" data-ph-buyer="For example: 2 containers of scoured wool, delivery to Kandla in March" data-ph-supplier="For example: 2 containers a month of sorted cotton rags, 45 kg bales, from New Jersey"></textarea>
+            </div>
+            <div class="form-field wz-price">
+              <label for="f-price"><span data-for="buyer">Target price</span><span data-for="supplier">Your price</span> <span class="opt-pill">Optional</span></label>
+              <input id="f-price" name="price" type="text" autocomplete="off" placeholder="Price or price range per kg, and delivery terms" data-ph-buyer="Price or price range per kg, and delivery terms" data-ph-supplier="Price or price range per kg, and shipping terms" />
             </div>
             <p class="wz-summary" id="wzSummary"></p>
             <p class="wz-privacy">We use your details only to answer your enquiry. See our <a href="/privacy">Privacy Policy</a>.</p>

@@ -2568,3 +2568,4 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   body.has-cookie-notice .wa-fab { bottom: 170px; }
 }
 @media (prefers-reduced-motion: reduce) { .cookie-notice { animation: none; } }
+.wizard .wz-price { margin-top: 16px; }
