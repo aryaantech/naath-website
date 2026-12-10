@@ -4,7 +4,7 @@
    While it is empty, nothing loads and no cookie notice is shown.
    ============================================================ */
 (function () {
-  var GA_ID = ""; // e.g. "G-AB12CD34EF"
+  var GA_ID = "G-210RRE6BZ6";
   if (!GA_ID) return;
 
   var KEY = "naath-cookie-choice"; // "yes" or "no"
