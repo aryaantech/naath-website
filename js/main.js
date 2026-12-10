@@ -310,7 +310,15 @@
     setRole(new FormData(form).get("role"));
     form.querySelectorAll('[name="role"]').forEach((r) => r.addEventListener("change", () => setRole(r.value)));
 
+    // tell analytics (js/analytics.js) once a visitor starts filling the form
+    let started = false;
+    const announce = (name) => {
+      const d = new FormData(form);
+      document.dispatchEvent(new CustomEvent(name, { detail: { role: d.get("role") || "", product: d.get("product") || "" } }));
+    };
+
     const show = (i, focus = true) => {
+      if (focus && !started) { started = true; announce("naath:enquiry-start"); }
       current = i;
       steps.forEach((s, n) => s.classList.toggle("is-active", n === i));
       labels.forEach((l, n) => {
@@ -425,6 +433,7 @@
       card.classList.remove("is-sending");
       form.hidden = true;
       success.hidden = false;
+      announce("naath:enquiry-sent");
       if (result === "pending") request.catch(failed);
     });
   }

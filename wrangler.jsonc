@@ -1,0 +1,10 @@
+// Cloudflare Workers settings for naath.in (a static site, no server code).
+// not_found_handling shows /404.html for any missing page instead of a blank screen.
+{
+  "name": "naath-website",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

@@ -195,6 +195,7 @@
               <textarea id="f-msg" name="message" placeholder="For example: 2 containers of scoured wool, delivery to Kandla in March" data-ph-buyer="For example: 2 containers of scoured wool, delivery to Kandla in March" data-ph-supplier="For example: 2 containers a month of sorted cotton rags, 45 kg bales, from New Jersey"></textarea>
             </div>
             <p class="wz-summary" id="wzSummary"></p>
+            <p class="wz-privacy">We use your details only to answer your enquiry. See our <a href="/privacy">Privacy Policy</a>.</p>
           </fieldset>
 
           <div class="wz-nav">
@@ -260,7 +261,7 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; <span id="year"></span> Naath Industries Pvt. Ltd. All rights reserved.</span>
-        <span>Indenting house since 1981</span>
+        <span class="footer-legal"><a href="/privacy">Privacy Policy</a><button type="button" class="cookie-link" data-cookie-settings hidden>Cookie settings</button><span>Indenting house since 1981</span></span>
       </div>
     </div>
   </footer>
@@ -271,6 +272,7 @@
   </a>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="js/analytics.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

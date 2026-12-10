@@ -2507,3 +2507,64 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
   .values-band .info-card h3 { font-size: 1.12rem; margin-bottom: 4px; }
   .values-band .info-card p { font-size: 0.88rem; }
 }
+
+/* ============================================================
+   Privacy policy
+   ============================================================ */
+.legal { max-width: 72ch; margin: 0 auto; color: var(--ink-soft); font-size: 1.02rem; }
+.legal-updated { font-size: 0.85rem; letter-spacing: 0.04em; color: var(--earth); margin-bottom: 8px; }
+.legal h2 { color: var(--ink); font-size: clamp(1.3rem, 2.2vw, 1.6rem); margin: 40px 0 12px; }
+.legal p + p { margin-top: 12px; }
+.legal ul { margin: 12px 0; display: grid; gap: 10px; }
+.legal li { position: relative; padding-left: 22px; }
+.legal li::before { content: ""; position: absolute; left: 2px; top: 0.7em; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.legal strong { color: var(--ink); }
+.legal a, .wz-privacy a { color: var(--green-600); text-decoration: underline; text-underline-offset: 3px; }
+
+/* footer: privacy + cookie settings links */
+.footer-legal { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.footer-legal a, .cookie-link { color: inherit; font-size: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-legal a:hover, .cookie-link:hover { color: var(--gold); }
+.cookie-link[hidden] { display: none; }
+.wz-privacy { margin-top: 12px; font-size: 0.8rem; color: var(--ink-soft); }
+
+/* ============================================================
+   Page not found
+   ============================================================ */
+.nf-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.nf-card {
+  display: grid; gap: 6px; padding: 22px; border-radius: var(--radius-sm);
+  background: var(--white); border: 1px solid var(--line); color: var(--ink-soft); font-size: 0.9rem;
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s, border-color 0.3s;
+}
+.nf-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+.nf-k { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; color: var(--green-900); }
+.nf-actions { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
+@media (max-width: 900px) { .nf-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .nf-grid { grid-template-columns: 1fr; } .nf-actions .btn { width: 100%; justify-content: center; } }
+
+/* ============================================================
+   Cookie notice (only shown once Google Analytics is switched on)
+   ============================================================ */
+.cookie-notice {
+  position: fixed; left: 22px; bottom: 22px; z-index: 95; max-width: 400px;
+  padding: 20px 22px; border-radius: var(--radius-sm);
+  background: var(--green-950); color: var(--cream); box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(212, 169, 78, 0.4);
+  font-size: 0.9rem; line-height: 1.55;
+  animation: cookie-in 0.5s var(--ease-out);
+}
+.cookie-notice[hidden] { display: none; }
+.cookie-notice a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.cookie-btns { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 14px; }
+.cookie-btns .btn { padding: 10px 22px; font-size: 0.88rem; }
+.cookie-no { color: var(--cream); opacity: 0.8; padding: 10px 14px; border-radius: 999px; }
+.cookie-no:hover { opacity: 1; background: rgba(250, 247, 240, 0.08); }
+@keyframes cookie-in { from { opacity: 0; transform: translateY(16px); } }
+@media (max-width: 640px) {
+  .cookie-notice { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+  .cookie-btns { justify-content: stretch; }
+  .cookie-btns > * { flex: 1; justify-content: center; }
+  body.has-cookie-notice .wa-fab { bottom: 170px; }
+}
+@media (prefers-reduced-motion: reduce) { .cookie-notice { animation: none; } }
