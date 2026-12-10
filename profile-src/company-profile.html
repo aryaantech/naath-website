@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!--
+  Naath Industries company profile (source for /naath-company-profile.pdf).
+  Not published on the site (profile-src/ is in .assetsignore).
+  To rebuild the PDF after editing, run from the project folder:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --no-pdf-header-footer \
+    --virtual-time-budget=8000 --print-to-pdf=naath-company-profile.pdf profile-src/company-profile.html
+  Never add prices, rates, or the names of buyers or suppliers.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Naath Industries Pvt. Ltd. | Company Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --green-950: #06251b; --green-900: #0b3d2e; --green-800: #14532d; --green-600: #1a7a4f;
+    --cream: #faf7f0; --cream-2: #f3eee2; --sand: #e7dfcc; --earth: #8a6f4d;
+    --ink: #10231c; --ink-soft: #3d554a; --gold: #d4a94e; --gold-deep: #a97c2a;
+    --display: "Fraunces", Georgia, serif; --body: "Inter", -apple-system, sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: var(--body); color: var(--ink); font-size: 10.5pt; line-height: 1.55; background: #fff; }
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; background: var(--cream); padding: 20mm 18mm 18mm; }
+  .page:last-child { page-break-after: auto; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 600; color: var(--green-900); line-height: 1.12; }
+  h2 { font-size: 25pt; margin-bottom: 5mm; }
+  h3 { font-size: 13pt; margin-bottom: 1.5mm; }
+  p { color: var(--ink-soft); }
+  .eyebrow { font-size: 8pt; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 3mm; }
+  .logo { display: block; aspect-ratio: 1852 / 531; background-color: var(--green-900);
+          -webkit-mask: url("../images/logo-mask.png") center / contain no-repeat; mask: url("../images/logo-mask.png") center / contain no-repeat; }
+  .rule { width: 18mm; height: 0.8mm; background: var(--gold); margin: 6mm 0; }
+  .foot { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; display: flex; justify-content: space-between;
+          font-size: 7.5pt; letter-spacing: 0.08em; color: var(--earth); border-top: 0.3mm solid var(--sand); padding-top: 3mm; }
+
+  /* ---------- cover ---------- */
+  .cover { background: var(--green-950); color: var(--cream); padding: 0; }
+  .cover-img { position: absolute; inset: 0 0 auto 0; height: 150mm; background: url("../images/trade.jpg") center / cover; }
+  .cover-img::after { content: ""; position: absolute; inset: 0;
+          background: linear-gradient(180deg, rgba(6,37,27,0.35) 0%, rgba(6,37,27,0.55) 55%, var(--green-950) 100%); }
+  .cover-top { position: absolute; top: 18mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+  .logo-img { display: block; width: auto; }
+  .cover-top .logo-img { height: 13mm; }
+  .cover-top span { font-size: 8pt; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  .cover-body { position: absolute; left: 18mm; right: 18mm; top: 132mm; z-index: 2; }
+  .cover h1 { color: var(--cream); font-size: 40pt; line-height: 1.04; margin: 4mm 0 7mm; }
+  .cover h1 em { font-style: italic; color: var(--gold); }
+  .cover .lead { color: rgba(250,247,240,0.82); font-size: 12pt; max-width: 150mm; }
+  .cover-sectors { display: flex; gap: 3mm; margin-top: 12mm; flex-wrap: wrap; }
+  .cover-sectors span { border: 0.3mm solid rgba(212,169,78,0.6); color: var(--cream); border-radius: 20mm; padding: 2mm 5mm; font-size: 9pt; font-weight: 500; }
+  .cover-foot { position: absolute; left: 18mm; right: 18mm; bottom: 16mm; display: flex; justify-content: space-between; align-items: end;
+          border-top: 0.3mm solid rgba(250,247,240,0.18); padding-top: 5mm; font-size: 9pt; color: rgba(250,247,240,0.75); }
+  .cover-foot strong { display: block; color: var(--gold); font-size: 8pt; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 1mm; }
+
+  /* ---------- about ---------- */
+  .about-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 10mm; align-items: start; }
+  .about-grid p + p { margin-top: 3.5mm; }
+  .about-img { height: 68mm; border-radius: 4mm; background: url("../images/heritage-mill.jpg") center / cover; border: 1.2mm solid var(--gold); }
+  .about-img-cap { font-size: 7.5pt; color: var(--earth); margin-top: 2mm; letter-spacing: 0.04em; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 9mm 0 8mm; background: var(--green-950); border-radius: 4mm; overflow: hidden; }
+  .stat { padding: 6mm 5mm; border-right: 0.3mm solid rgba(212,169,78,0.3); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-family: var(--display); font-size: 21pt; color: var(--gold); line-height: 1; margin-bottom: 2mm; font-weight: 600; }
+  .stat span { color: var(--cream); font-size: 8.5pt; opacity: 0.85; }
+  .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+  .person { background: #fff; border-radius: 3mm; padding: 5mm; border: 0.3mm solid var(--sand); }
+  .person small { display: block; color: var(--gold-deep); font-weight: 700; font-size: 7.5pt; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 2mm; }
+  .person p { font-size: 8.8pt; }
+
+  .quote { margin-top: 8mm; padding: 1mm 0 1mm 7mm; border-left: 0.8mm solid var(--gold); }
+  .quote p { font-family: var(--display); font-size: 12.5pt; line-height: 1.4; color: var(--green-900); font-style: italic; }
+  .quote span { display: block; margin-top: 3mm; font-size: 9pt; color: var(--ink-soft); }
+
+  /* ---------- products ---------- */
+  .sectors { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 2mm; }
+  .sector { background: #fff; border-radius: 4mm; overflow: hidden; border: 0.3mm solid var(--sand); }
+  .sector-img { height: 36mm; background-size: cover; background-position: center; }
+  .sector-body { padding: 5mm 5.5mm 5.5mm; }
+  .sector-body p { font-size: 9pt; margin-bottom: 3mm; }
+  .grades { display: flex; flex-wrap: wrap; gap: 1.6mm; }
+  .grades span { background: var(--cream-2); color: var(--green-900); border-radius: 10mm; padding: 1mm 3mm; font-size: 7.8pt; font-weight: 500; }
+  .sourced { margin-top: 6mm; text-align: center; font-size: 9.5pt; color: var(--ink-soft); }
+  .sourced b { color: var(--green-900); }
+
+  /* ---------- how we work ---------- */
+  .work { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; }
+  .steps { display: grid; gap: 4mm; }
+  .step { display: grid; grid-template-columns: 11mm 1fr; gap: 4mm; align-items: start; }
+  .step i { font-style: normal; width: 11mm; height: 11mm; border-radius: 50%; border: 0.4mm solid var(--gold); color: var(--gold-deep);
+            display: grid; place-items: center; font-weight: 700; font-size: 9pt; }
+  .step p { font-size: 9pt; }
+  .export { margin-top: 9mm; background: var(--green-950); border-radius: 4mm; padding: 8mm 9mm; color: var(--cream); display: grid; grid-template-columns: 1.2fr 1fr; gap: 8mm; }
+  .export h3 { color: var(--cream); font-size: 16pt; }
+  .export p { color: rgba(250,247,240,0.8); font-size: 9.2pt; }
+  .export ul { list-style: none; display: grid; gap: 2mm; align-content: center; }
+  .export li { font-size: 9pt; padding-left: 5mm; position: relative; color: var(--cream); }
+  .export li::before { content: ""; position: absolute; left: 0; top: 1.7mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: var(--gold); }
+  .values { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin-top: 9mm; }
+  .value { border-top: 0.6mm solid var(--gold); padding-top: 3.5mm; }
+  .value h3 { font-size: 11.5pt; }
+  .value p { font-size: 8.5pt; }
+  .reach { margin-top: 9mm; }
+  .reach p { font-size: 9pt; }
+  .reach-list { display: flex; flex-wrap: wrap; gap: 1.6mm; margin-top: 3mm; }
+  .reach-list span { border: 0.3mm solid var(--sand); background: #fff; border-radius: 10mm; padding: 1mm 3mm; font-size: 7.8pt; color: var(--ink-soft); }
+
+  /* ---------- contact ---------- */
+  .contact { background: var(--green-950); color: var(--cream); }
+  .contact h2 { color: var(--cream); font-size: 32pt; }
+  .contact .lead { color: rgba(250,247,240,0.8); font-size: 12pt; max-width: 140mm; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 14mm; }
+  .c-card { border: 0.3mm solid rgba(212,169,78,0.45); border-radius: 4mm; padding: 6mm 6.5mm; }
+  .c-card small { display: block; color: var(--gold); font-size: 7.5pt; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 2mm; }
+  .c-card a, .c-card span { color: var(--cream); text-decoration: none; font-size: 12pt; font-weight: 500; }
+  .c-card.wide { grid-column: 1 / -1; }
+  .contact .contact-logo { height: 15mm; position: absolute; left: 18mm; bottom: 26mm; }
+  .contact .sign { position: absolute; right: 18mm; bottom: 27mm; text-align: right; color: rgba(250,247,240,0.65); font-size: 9pt; }
+  .contact .sign b { display: block; color: var(--gold); font-family: var(--display); font-size: 14pt; font-weight: 600; }
+  .contact .foot { color: rgba(250,247,240,0.55); border-top-color: rgba(250,247,240,0.15); }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="page cover">
+  <div class="cover-img"></div>
+  <div class="cover-top"><img class="logo-img" src="../images/logo-mask.png" alt="Naath" /><span>Company Profile</span></div>
+  <div class="cover-body">
+    <div class="eyebrow" style="color: var(--gold);">Indenting house · Est. 1981 · Mumbai, India</div>
+    <h1>We connect suppliers<br />and buyers of textiles,<br /><em>worldwide.</em></h1>
+    <p class="lead">Naath Industries Pvt. Ltd. is a third-generation, family-owned enterprise and one of India's leading indenting houses, representing reputed suppliers worldwide since 1981.</p>
+    <div class="cover-sectors"><span>Wools</span><span>Textile Recycling</span><span>Industrial Wipers</span><span>Mixed Rags</span></div>
+  </div>
+  <div class="cover-foot">
+    <div><strong>Naath Industries Pvt. Ltd.</strong>Karim Building, 56, Mohamedali Road, Mumbai 400 003, India</div>
+    <div style="text-align:right;"><strong>naath.in</strong>info@naath.in · +91 99878 77000</div>
+  </div>
+</section>
+
+<!-- 2. About -->
+<section class="page">
+  <div class="eyebrow">About Us</div>
+  <h2>Three generations in textiles.</h2>
+  <div class="about-grid">
+    <div>
+      <p>Our story begins with our patriarch, Rai Bahadur Kanwar Raj Nath, founder of our family's composite woollen mills. A respected member of the industry, he was elected Chairman of the Indian Woollen Mills Federation.</p>
+      <p>His son, Kanwar Vilas Nath, ran the family's composite woollen mills and has been part of the Indian delegation at IWTO and SMART conferences around the world. He diversified the business into the recycling industry, helping drive global sustainability.</p>
+      <p>Today Shivas Nath and Reshma Nath carry that vision forward across markets in the UK, Europe, the USA, Canada, New Zealand, the Middle East and the Far East.</p>
+    </div>
+    <div>
+      <div class="about-img"></div>
+      <div class="about-img-cap">From our family's woollen mill heritage</div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>1981</b><span>Naath Industries established</span></div>
+    <div class="stat"><b>3rd</b><span>generation in the textile industry</span></div>
+    <div class="stat"><b>45+</b><span>countries we work with</span></div>
+    <div class="stat"><b>4</b><span>product sectors</span></div>
+  </div>
+  <div class="eyebrow">Leadership</div>
+  <div class="people">
+    <div class="person"><small>Founder</small><h3>Kanwar Vilas Nath</h3><p>An industry veteran who ran the family's composite woollen mills and diversified the business into recycling.</p></div>
+    <div class="person"><small>Director</small><h3>Reshma Nath</h3><p>Heads our growing recycling and upcycling business, with new innovations across multiple markets.</p></div>
+    <div class="person"><small>Director</small><h3>Shivas Nath</h3><p>Joined in 2000 after training in wool sciences at Massey University, New Zealand.</p></div>
+  </div>
+  <blockquote class="quote">
+    <p>&ldquo;Like our own company, dozens of our clients in India and overseas are second- or third-generation businesses, and our relationships with them have grown over the generations.&rdquo;</p>
+    <span>Regular visits to the factories and warehouses of our principals and customers keep that personal touch, and bring accountability to everything we do.</span>
+  </blockquote>
+  <div class="foot"><span>NAATH INDUSTRIES PVT. LTD.</span><span>COMPANY PROFILE · 02</span></div>
+</section>
+
+<!-- 3. What we trade -->
+<section class="page">
+  <div class="eyebrow">Key Products</div>
+  <h2>What we trade.</h2>
+  <p style="max-width: 150mm;">We connect buyers in India with reputed suppliers around the world in four sectors, and export industrial wipers from India. Below are the grades we handle in the highest volumes.</p>
+  <div class="sectors" style="margin-top: 8mm;">
+    <div class="sector">
+      <div class="sector-img" style="background-image: url('../images/covers/wools.jpg');"></div>
+      <div class="sector-body">
+        <h3>Wools</h3>
+        <p>Raw, greasy and scoured wools and wool wastes from trusted origins, for spinners and woollen mills.</p>
+        <div class="grades"><span>Carpet grade</span><span>Greasy</span><span>Scoured</span><span>Tannery</span><span>British</span><span>New Zealand</span><span>Wool waste / noils</span><span>Semi merino, 26+ microns</span></div>
+      </div>
+    </div>
+    <div class="sector">
+      <div class="sector-img" style="background-image: url('../images/covers/recycling.jpg');"></div>
+      <div class="sector-body">
+        <h3>Textile Recycling</h3>
+        <p>Used clothing and textile wastes, mutilated at origin for recycling.</p>
+        <div class="grades"><span>Mutilated rags</span><span>Synthetic waste</span><span>Cotton &amp; denim waste</span><span>Acrylic waste</span><span>Sweaters</span></div>
+      </div>
+    </div>
+    <div class="sector">
+      <div class="sector-img" style="background-image: url('../images/covers/wipers.jpg');"></div>
+      <div class="sector-body">
+        <h3>Industrial Wipers</h3>
+        <p>Wiping cloths cut from recovered textiles, supplied in India and exported to Europe and worldwide.</p>
+        <div class="grades"><span>T-shirt &amp; knit</span><span>Towel &amp; terry</span><span>Sweatshirt &amp; fleece</span><span>Bedsheet &amp; woven cotton</span><span>Flannel</span></div>
+      </div>
+    </div>
+    <div class="sector">
+      <div class="sector-img" style="background-image: url('../images/covers/mixed-rags.jpg');"></div>
+      <div class="sector-body">
+        <h3>Mixed Rags</h3>
+        <p>Mixed used clothing from the USA, supplied for sorting and grading in the Kandla Free Zone.</p>
+        <div class="grades"><span>Unsorted mixed clothing</span><span>Institutional &amp; original</span><span>Mixed cotton rags</span><span>Mixed clothing waste</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="sourced"><b>Need something similar?</b> We source similar materials on request.</p>
+  <div class="foot"><span>NAATH INDUSTRIES PVT. LTD.</span><span>COMPANY PROFILE · 03</span></div>
+</section>
+
+<!-- 4. How we work -->
+<section class="page">
+  <div class="eyebrow">How We Work</div>
+  <h2>An indenting house you can rely on.</h2>
+  <div class="work">
+    <div>
+      <p>As an indenting house, we act as the trading agent between overseas suppliers and buyers. We represent reputed suppliers worldwide, take orders (indents) from buyers, and handle the introduction, negotiation and follow-through until the container arrives. Goods ship directly from the supplier to the buyer.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><i>01</i><div><h3>Tell us your need</h3><p>Material, grade, volume and timing.</p></div></div>
+      <div class="step"><i>02</i><div><h3>We match the supplier</h3><p>From our worldwide network, with terms agreed for you.</p></div></div>
+      <div class="step"><i>03</i><div><h3>We follow it through</h3><p>Regular updates from order to shipment and arrival.</p></div></div>
+    </div>
+  </div>
+  <div class="export">
+    <div>
+      <div class="eyebrow" style="color: var(--gold);">Export from India</div>
+      <h3>Industrial wipers for Europe and worldwide</h3>
+      <p>We export graded industrial wipers from India to distributors, cleaning supply companies and industrial users, cut, sorted and packed to the buyer's specification and shipped by the container.</p>
+    </div>
+    <ul>
+      <li>Grade, size and colour agreed with you</li>
+      <li>Limits on lint and contamination</li>
+      <li>Pressed bales, boxes or bags, labelled to order</li>
+      <li>Followed through to delivery</li>
+    </ul>
+  </div>
+  <div class="values">
+    <div class="value"><h3>Best prices</h3><p>Long relationships with leading suppliers secure competitive terms for our clients.</p></div>
+    <div class="value"><h3>Timely orders</h3><p>We follow every order through to shipment so material arrives when needed.</p></div>
+    <div class="value"><h3>Fast communication</h3><p>Quick replies and regular updates at every stage.</p></div>
+    <div class="value"><h3>Trust</h3><p>A reputation built on keeping our word, across generations.</p></div>
+  </div>
+  <div class="reach">
+    <div class="eyebrow">Global Reach</div>
+    <p>We work with suppliers and buyers in more than 45 countries, including:</p>
+    <div class="reach-list"><span>United States</span><span>Canada</span><span>United Kingdom</span><span>Ireland</span><span>Germany</span><span>Netherlands</span><span>Belgium</span><span>France</span><span>Italy</span><span>Spain</span><span>Portugal</span><span>Poland</span><span>Sweden</span><span>Denmark</span><span>Australia</span><span>New Zealand</span><span>UAE</span><span>Saudi Arabia</span><span>Turkey</span><span>Japan</span><span>South Korea</span><span>Thailand</span><span>Vietnam</span><span>Sri Lanka</span></div>
+  </div>
+  <div class="foot"><span>NAATH INDUSTRIES PVT. LTD.</span><span>COMPANY PROFILE · 04</span></div>
+</section>
+
+<!-- 5. Contact -->
+<section class="page contact">
+  <div class="eyebrow" style="color: var(--gold); margin-top: 20mm;">Get in Touch</div>
+  <h2>Let's talk about<br />your next order.</h2>
+  <p class="lead">Whether you are buying material or a supplier looking for representation, tell us the product, grade and volume, and we will get back to you quickly.</p>
+  <div class="contact-grid">
+    <div class="c-card"><small>Email</small><a href="mailto:info@naath.in">info@naath.in</a></div>
+    <div class="c-card"><small>Phone</small><a href="tel:+919987877000">+91 99878 77000</a></div>
+    <div class="c-card"><small>WhatsApp</small><a href="https://wa.me/917304203222">+91 73042 03222</a></div>
+    <div class="c-card"><small>Website</small><a href="https://naath.in/">naath.in</a></div>
+    <div class="c-card wide"><small>Office</small><a href="https://maps.app.goo.gl/trSnhtv2VowYAens8">Karim Building, 56, Mohamedali Road, Mumbai 400 003, India</a></div>
+    <div class="c-card"><small>Enquiries</small><a href="https://naath.in/enquiry">naath.in/enquiry</a></div>
+    <div class="c-card"><small>LinkedIn</small><a href="https://www.linkedin.com/company/145555052/">Naath Industries</a></div>
+  </div>
+  <img class="logo-img contact-logo" src="../images/logo-mask.png" alt="Naath" />
+  <div class="sign"><b>Since 1981</b>Indenting house · Mumbai, India</div>
+  <div class="foot"><span>NAATH INDUSTRIES PVT. LTD.</span><span>COMPANY PROFILE · 05</span></div>
+</section>
+
+</body>
+</html>

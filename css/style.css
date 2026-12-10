@@ -2578,3 +2578,25 @@ a.address-link:hover { color: var(--gold); text-decoration-color: currentColor; 
 @media (max-width: 640px) { .contact-card .icon svg.li-logo { width: 20px; height: 20px; } }
 .footer-li { display: inline-flex; align-items: center; gap: 9px; }
 .footer-li .li-logo { width: 16px; height: 16px; flex: none; }
+
+/* Wipers export page links */
+.nav-dropdown-menu a.mega-sub.mega-export { color: var(--gold-deep) !important; font-weight: 600; }
+.supply-note.export-note { display: flex; width: fit-content; margin-top: 10px; }
+.supply-note.export-note + .supply-note { margin-top: 6px; }
+.ex-intro .ex-more { display: flex; width: fit-content; margin-top: 20px; color: var(--gold); }
+.ex-intro .ex-more svg { color: var(--gold); }
+.ex-intro .ex-more:hover { color: var(--cream); }
+
+/* Company profile PDF links */
+.pdf-link {
+  display: inline-flex; align-items: center; gap: 12px; margin-top: 26px;
+  padding: 11px 20px 11px 16px; border-radius: 14px;
+  border: 1px solid rgba(212, 169, 78, 0.55); color: var(--cream); font-weight: 600; font-size: 0.95rem;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease-out);
+}
+.pdf-link svg { width: 22px; height: 22px; color: var(--gold); flex: none; }
+.pdf-link small { display: block; font-weight: 500; font-size: 0.75rem; opacity: 0.65; letter-spacing: 0.04em; }
+.pdf-link:hover { background: rgba(212, 169, 78, 0.12); border-color: var(--gold); transform: translateY(-2px); }
+.quick-main .pdf-text { margin-left: 22px; }
+.quick-main .pdf-text svg { width: 19px; height: 19px; }
+@media (max-width: 900px) { .quick-main .pdf-text { display: flex; width: fit-content; margin: 18px auto 0; } }
